@@ -2,21 +2,34 @@
 
 This repository contains all the code to create the models and run analysis on the results.
 Please cite the following paper if you use this code in your research:
+
+> Murphy, T.I. & Armitage, J.A. (2026) Diabetic retinopathy feature utilisation in 54 convolutional neural networks: A heatmap analysis. Acta Ophthalmologica, 00, 1–12. Available from: https://doi.org/10.1111/aos.70274
+
+Or use this BibTeX entry:
 ```
-How does AI detect diabetic retinopathy from retinal photos? A heatmap analysis of 54 deep learning models.
-Timothy I. Murphy, James A. Armitage.
-medRxiv 2026.06.19.26356040; doi: https://doi.org/10.64898/2026.06.19.26356040
+@article{murphy2026,
+author = {Murphy, Timothy I. and Armitage, James A.},
+title = {Diabetic retinopathy feature utilisation in 54 convolutional neural networks: A heatmap analysis},
+journal = {Acta Ophthalmologica},
+volume = {00},
+pages = {1--12},
+keywords = {artificial intelligence, deep learning, diabetic retinopathy, heatmap analysis, ophthalmology, optometry},
+doi = {https://doi.org/10.1111/aos.70274},
+url = {https://onlinelibrary.wiley.com/doi/abs/10.1111/aos.70274},
+eprint = {https://onlinelibrary.wiley.com/doi/pdf/10.1111/aos.70274}
+}
 ```
 
 ## Datasets
 Data in ths study are sourced from:
-* DDR Dataset: https://github.com/nkicsl/DDR-dataset
+* DDR Dataset: https://github.com/nkicsl/DDR-dataset with additional annotations from Murphy et al. (2024): https://doi.org/10.3390/jcm13030807 
 * BRSET Dataset: https://github.com/luisnakayama/BRSET
 * Kaggle Resized 2015 & 2019 blindness detection images dataset: https://www.kaggle.com/datasets/benjaminwarner/resized-2015-2019-blindness-detection-images
 
 Some images in the DDR are graded incorrectly so have been adjusted as shown below, with reasoning in brackets.
 
-Also: 20170622080837660.jpg severe --> PDR (NVE)
+Also:
+* 20170622080837660.jpg severe --> PDR (NVE)
 * 007-2764-100.jpg mild --> moderate (exudates)
 * 20170519153500194.jpg mild --> moderate (haemorrhages)
 * 20170518171333730.jpg mild --> moderate (haemorrhages)
